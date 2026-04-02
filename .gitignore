@@ -1,0 +1,11 @@
+.pw-profile/
+storage_state.json
+.env
+.venv/
+__pycache__/
+*.pyc
+logs/
+*.har
+api_profile.json
+evidence/
+reports/
